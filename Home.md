@@ -1,40 +1,61 @@
 # EULA Wiki
-EULA.AI takes an EULA and provides a summary and ethical review.
+A simple web application that tells you if your end-user license agreement is ethical and summarizes your document for easy understanding.
 
-## Running EULA.AI Locally
-Pull this Github repository. There are several required packages to run the model, so consider setting up a virtual environment. This is, however, optional.
+## Virtual Environment
+There are several required packages to run the model, so consider setting up a virtual environment. This is, however, optional.
 
 [Install, Create, and Activate a Virtual Environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/)
 
-Here is a list of dependencies required to run the model:
+## Setup
 
-[python==3.8.5](https://www.python.org/downloads/)
+To clone and run this application, you will need [Git](https://git-scm.com), [Python 3.8.5](https://www.python.org/downloads/release/python-385/), and [Node.js](https://nodejs.org/en/download/) (which comes with [npm](http://npmjs.com)) installed on your computer. Begin by cloning repository:
 
-[numpy==1.19.5](https://numpy.org/install/)
+```bash
+# Clone this repository
+$ git clone https://github.com/cs130-w21/22.git
 
-[pandas==1.2.1](https://pandas.pydata.org/pandas-docs/stable/getting_started/install.html)
-
-[torch==1.7.1](https://pytorch.org/get-started/locally/)
-
-[transformers==4.2.2](https://huggingface.co/transformers/installation.html)
-
-[flask==1.1.2](https://flask.palletsprojects.com/en/1.1.x/installation/)
-
-[pdfminer.six==20201018](https://pypi.org/project/pdfminer.six/)
-
-[npm==6.14.4](https://www.npmjs.com/get-npm) + dependencies
-
-
-After installing the packages, navigate to 22/backend/ and run flaskApi.py.
+# Go into the repository
+$ cd 22
 ```
-python3 flaskApi.py
+
+Download the [machine learning model](https://drive.google.com/file/d/1zrMjfwqDHHSCeRlho4C0-iOQ90r5XvwK/view) and place the tarball into the `backend/` folder, set up, and run Flask server:
+
+```bash
+# Go into backend/ folder
+$ cd backend
+
+# Run script to set up folder for model
+$ ./fetch_model.sh
+
+# Install Python dependencies
+$ pip3 install -r requirements.txt
+
+# Set environment variable
+$ export FLASK_APP=flaskApi.py
+
+# Run Flask app
+$ flask run
 ```
-Then navigate to 22/frontend/ and run these commands:
+
+In a new terminal, install dependencies and run the frontend with npm:
+
+```bash
+# Install dependencies
+$ npm install
+
+# Run the app
+$ npm start
 ```
-npm install
-npm start
+
+Or, use [yarn](https://yarnpkg.com/):
+
+```bash
+# Install dependencies
+$ yarn install
+
+# Run the app
+$ yarn start
 ```
-The web page should open.
 
 ## Instructions
 The EULA.AI operates with two types of input: a EULA as a pdf and a EULA as text. 
