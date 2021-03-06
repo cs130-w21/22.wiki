@@ -24,15 +24,7 @@ Here is a list of dependencies required to run the model:
 
 [npm==6.14.4](https://www.npmjs.com/get-npm) + dependencies
 
-```
-python==3.8.8
-torch==1.7.1
-transformers==4.2.2
-numpy==1.19.5
-pandas==1.2.1
-pdfminer.six
-flask
-```
+
 After installing the packages, navigate to 22/backend/ and run flaskApi.py.
 ```
 python3 flaskApi.py
@@ -42,7 +34,7 @@ Then navigate to 22/frontend/ and run these commands:
 npm install
 npm start
 ```
-A web page should open.
+The web page should open.
 
 ## Instructions
 The EULA.AI operates with two types of input: a EULA as a pdf and a EULA as text. 
