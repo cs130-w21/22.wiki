@@ -1,4 +1,4 @@
-# EULA Wiki
+# eula.ai
 A simple web application that tells you if your end-user license agreement is ethical and summarizes your document for easy understanding.
 
 ## Virtual Environment
