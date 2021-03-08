@@ -86,3 +86,4 @@ You may alternatively drag and drop this file into the blue box. Once the file i
 
 ### Error from Backend
 If the backend server returns an error, the right-hand-side Output box should display the following error screen with a clear error message.
+![](https://github.com/cs130-w21/22/blob/master/frontend/public/error_screen.png)
